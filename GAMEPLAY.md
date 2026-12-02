@@ -72,7 +72,7 @@ While in dialogue, press **F** on keyboard or **RS** on controller to switch the
 ---
 
 ### Bloodskal Blade
-Due to how [BFCO](https://www.nexusmods.com/skyrimspecialedition/mods/117052) works, the Bloodskal Blade's mechanics have been reworked with [Bloodskal Weapon Art](https://www.nexusmods.com/skyrimspecialedition/mods/114317). Holding the left and right movement keys while performing normal attacks triggers **horizontal** waves, while holding them during power attacks triggers **vertical** waves.
+Due to how [BFCO](https://www.nexusmods.com/skyrimspecialedition/mods/117052) works, the Bloodskal Blade's mechanics have been reworked with [Bloodskal Weapon Art](https://www.nexusmods.com/skyrimspecialedition/mods/114317). Holding the left or right movement keys while performing normal attacks triggers **horizontal** waves, while holding forward or backward movement keys triggers **vertical** waves.
 
 ---
 
